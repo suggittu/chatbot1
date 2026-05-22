@@ -1,7 +1,7 @@
 import chainlit as cl
 from google import genai
 
-client = genai.Client(api_key="AIzaSyA46XeJpq56YQ_xrf2SnDK_hXNUR_Zh0LQ")
+client = genai.Client(api_key="")
 
 @cl.on_chat_start
 async def start():
